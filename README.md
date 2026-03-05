@@ -81,29 +81,13 @@ search, and web enrichment.
 
 ---
 
-### 2. Implement `HttpMcpClient`
-
-Open [agent/clients/http_mcp_client.py](task/agent/clients/http_mcp_client.py) and implement all `TODO` items.
-
-Connects to a remote MCP server over **Streamable HTTP**. Used for the UMS MCP server.
-
----
-
-### 3. Implement `StdioMcpClient`
-
-Open [agent/clients/stdio_mcp_client.py](task/agent/clients/stdio_mcp_client.py) and implement all `TODO` items.
-
-Spawns an MCP server in a **Docker container via stdio**. Used for the DuckDuckGo MCP server.
-
----
-
-### 4. Implement `McpTool`
+### 2. Implement `McpTool`
 
 Open [agent/tools/mcp_tool.py](task/agent/tools/mcp_tool.py) and implement all `TODO` items.
 
 ---
 
-### 5. Implement `ReadSkillTool`
+### 3. Implement `ReadSkillTool`
 
 Open [agent/tools/read_skill_tool.py](task/agent/tools/read_skill_tool.py) and implement all `TODO` items.
 
@@ -112,7 +96,7 @@ The agent calls it to load `SKILL.md` instructions before acting on a request.
 
 ---
 
-### 6. Implement `UMSAgent`
+### 4. Implement `UMSAgent`
 
 Open [agent/ums_agent.py](task/agent/ums_agent.py) and implement all `TODO` items.
 
@@ -123,7 +107,7 @@ Wraps the OpenAI `AsyncOpenAI` client and drives the **Tool Use** loop:
 
 ---
 
-### 7. Implement `ConversationManager`
+### 5. Implement `ConversationManager`
 
 Open [agent/conversation_manager.py](task/agent/conversation_manager.py) and implement all `TODO` items.
 
@@ -134,7 +118,7 @@ Manages the full conversation lifecycle backed by **Redis**:
 
 ---
 
-### 8. Implement `app.py`
+### 6. Implement `app.py`
 
 Open [agent/app.py](task/agent/app.py) and implement all `TODO` items.
 
@@ -143,8 +127,8 @@ FastAPI application with a lifespan that:
 2. Connects `HttpMcpClient` to the UMS MCP server and registers its tools
 3. Connects `StdioMcpClient` to the DuckDuckGo MCP server and registers its tools
 4. Registers `McpTool` for `HttpMcpClient` and `StdioMcpClient`
-4. Registers `ReadSkillTool`
-5. Creates `UMSAgent`, connects to Redis, creates `ConversationManager`
+5. Registers `ReadSkillTool`
+6. Creates `UMSAgent`, connects to Redis, creates `ConversationManager`
 
 REST endpoints:
 - `POST /conversations` — create conversation
@@ -155,14 +139,14 @@ REST endpoints:
 
 ---
 
-### 9. Implement `index.html`
+### 7. Implement `index.html`
 
 Open [index.html](task/index.html) and implement all `TODO` items. It will be our UI interface to work with UMS Agent
 
 #### Conversation request flow
 ![](task/flow-diagrams/communication.png)
 
-### 10. Run Infrastructure and Start the Application
+### 8. Run Infrastructure and Start the Application
 
 1. Run [docker-compose.yml](docker-compose.yml) with UMS Service, UMS MCP Server, Redis, and Redis Insight:
 2. Run the [agent/app.py](task/agent/app.py) application. The server starts on `http://localhost:8011`.
