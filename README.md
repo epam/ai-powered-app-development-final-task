@@ -50,6 +50,14 @@ pip install -r requirements.txt
 
 ---
 
+### UI
+![](task/flow-diagrams/ui-chat.png)
+
+### Application architecture
+![](task/flow-diagrams/general-flow.png)
+
+---
+
 ## Tasks
 
 ### 1. Implement the UMS User Management Skill
@@ -138,6 +146,9 @@ REST endpoints:
 ### 9. Implement `index.html`
 
 Open [index.html](task/index.html) and implement all `TODO` items. It will be our UI interface to work with UMS Agent
+
+#### Conversation request flow
+![](task/flow-diagrams/communication.png)
 
 ### 10. Run Infrastructure and Start the Application
 
