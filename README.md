@@ -1,4 +1,16 @@
-# Users Management Agent
+<h1 align="center">
+    Final Task: Users Management Agent
+</h1>
+<p align="center">
+    <a href="https://dialx.ai/">
+        <img src="https://dialx.ai/logo/dialx_logo.svg" alt="About DIALX">
+    </a>
+</p>
+<h4 align="center">
+    <a href="https://discord.gg/ukzj9U9tEe">
+        <img src="https://img.shields.io/static/v1?label=DIALX%20Community%20on&message=Discord&color=blue&logo=Discord&style=flat-square" alt="Discord">
+    </a>
+</h4>
 
 In this task, you will build a **production-ready Agent** with the Tool Use pattern connected to several MCP servers, 
 equipped with skills and Users PII protection (guardrail).
